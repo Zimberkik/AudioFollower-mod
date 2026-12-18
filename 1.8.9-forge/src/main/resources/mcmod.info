@@ -1,0 +1,11 @@
+[
+  {
+    "modid": "audiofollower",
+    "name": "Audio Follower",
+    "description": "Reloads the sound system to follow the new default audio",
+    "version": "1.0.0",
+    "mcversion": "1.8.9",
+    "logoFile": "folower.png",
+    "authorList": ["Zimberkik"]
+  }
+]
